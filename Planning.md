@@ -13,7 +13,7 @@ La divisón de tareas fue la siguiente:
   - Pantalla catalogo de examenes
   - Poner las issues en el kanban
   - Plan de pruebas: Recursos
-  - Ciberseguridad:
+  - Ciberseguridad: Endpoints sin autenticación, control de acceso por id, dependencias reconocidas
 - Lara Gele: 
   - Pantalla intento examen
   - Actualizar base de datos Django, incluyendo el modelo relacional(tablas de sql)
@@ -28,7 +28,7 @@ La divisón de tareas fue la siguiente:
   - Pantalla Login y pantalla contacto
   - Creación de la Wiki/registrar ceremonias
   - Plan de pruebas: Estrategia
-  - Ciberseguridad:
+  - Ciberseguridad: Secretos escritos directamente en el código, modo de desarrollo activo, orígenes permitidos
 - Cristian Felipe Pasquevich: 
   - Pantalla Splash y pantalla vista previa examen
   - Agregar un acceso para descargar la App
