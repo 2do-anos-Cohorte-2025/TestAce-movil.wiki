@@ -10,6 +10,10 @@
 - **[Lara Gele](https://github.com/laragele2005)** 
 - **[Luciano Nazareno Di Leo Rodriguez](https://github.com/D-LucianoDiLeo)**
 
+
+***
+
+
 ## Navegación Rápida
 - _Ceremonias Scrum:_
   - [Planning](Planning)
@@ -17,5 +21,7 @@
   - [Review](Review)
   - [Retrospective](Retrospective)
 - _[Testing](Testing)_
+- _[Ciberseguridad](Ciberseguridad)_
+- _[Bitácora](Bitacora)_
 - _[Documentación](Documentación)_
 
