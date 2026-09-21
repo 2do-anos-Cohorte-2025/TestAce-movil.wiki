@@ -22,6 +22,6 @@
   - [Retrospective](Retrospective)
 - _[Testing](Testing)_
 - _[Ciberseguridad](Ciberseguridad)_
-- _[Bitácora](Bitacora)_
+- _[Bitácora](Bitácora)_
 - _[Documentación](Documentación)_
 
