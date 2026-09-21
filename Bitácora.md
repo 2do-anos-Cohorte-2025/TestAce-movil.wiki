@@ -1,1 +1,1 @@
-Planning poker
+# [Issue Planning Poker](https://github.com/2do-anos-Cohorte-2025/TestAce-movil/issues/61)
