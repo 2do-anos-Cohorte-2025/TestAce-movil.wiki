@@ -19,4 +19,16 @@ Presentes:
 
 **_15/09/26:_** Reunión via discord donde se trabajó y debatió sobre los detalles finales de entrega.
 
-<img width="250" height="400" alt="WhatsApp Image 2026-09-21 at 22 05 54" src="https://github.com/user-attachments/assets/0fae39a9-b233-4ea0-bd2f-a32ac9d29264" />
+<img width="300" height="250" alt="Reunión 15-09-26" src="https://github.com/user-attachments/assets/b6bb0804-3e2b-4e82-9d1d-bd4b3ad4b1ee" />
+
+
+---
+
+# _Sprint 2_
+**_30/09/26:_** Reunión via discord donde se habló sobre cómo se consumirá la base de datos y la elaboración del CRUD de examen. Se podrá acceder a los exámenes creados a través del perfil del usuario.
+
+
+<img width="335" height="242" alt="Reunión 30-09-26" src="https://github.com/user-attachments/assets/991b4842-2f65-45ee-b16a-01bd03d6db37" />
+
+
+**_08/10/26:_** Reunión via discord donde se debatió sobre las correcciones recibidas en el sprint 1 y las tareas solicitadas para este sprint. Se dividieron la mayoría de tareas, a su vez se hablo sobre detalles en la navegabilidad de la app y diseño.
