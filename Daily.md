@@ -32,3 +32,5 @@ Presentes:
 
 
 **_08/10/26:_** Reunión via discord donde se debatió sobre las correcciones recibidas en el sprint 1 y las tareas solicitadas para este sprint. Se dividieron la mayoría de tareas, a su vez se hablo sobre detalles en la navegabilidad de la app y diseño.
+
+**_12/10/26:_** Reunión via discord, se habló sobre los avances en las tareas individuales y la implementación en conjunto de las mismas
