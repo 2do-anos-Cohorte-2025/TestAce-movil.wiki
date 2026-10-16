@@ -75,11 +75,11 @@ La división de tareas fue la siguiente:
   - Actualizar Plan de pruebas: Organización y planificación
 
 General:
-Actualizar la planilla de test case 
-Actualizar IEEE 830
-Aplicar Tests unitarios locales
-Actualizar planilla de Historias de usuario
-Video de App móvil
-Poner en marcha el plan de seguridad
-Declarar en kanban los bug y pruebas de testing
+* Actualizar la planilla de test case 
+* Actualizar IEEE 830
+* Aplicar Tests unitarios locales
+* Actualizar planilla de Historias de usuario
+* Video de App móvil
+* Poner en marcha el plan de seguridad
+* Declarar en kanban los bug y pruebas de testing
 ***
