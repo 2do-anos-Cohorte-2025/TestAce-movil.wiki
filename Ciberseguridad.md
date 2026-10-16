@@ -1,5 +1,7 @@
 - ## [Plan de Seguridad](https://docs.google.com/document/d/1HM_ztGZIm83eSjkTcrJaQ6LiFvBWff9F/edit?usp=sharing&ouid=104832010654657698512&rtpof=true&sd=true)
 
+- ## [Video de ciberseguridad](https://drive.google.com/file/d/1P-sVq3tNT2pszXjsbXSQy82s9LRAs0YJ/view?usp=sharing)
+
 - ### Aspectos de ciberseguridad a considerar
 >* Debido a fallos en graddle con dependencias para la implementación de un .env, la ip ha sido hardcodeada hasta encontrar una solución alternativa y más segura.
 >* Durante la fase de desarrollo de la aplicación, la base de datos permitirá  todos los host (ALLOWED_HOSTS = ['*']). Dicha configuración sera modificada durante el deploy de la base de datos.
