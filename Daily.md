@@ -39,3 +39,6 @@ Presentes:
 
 <img width="335" height="242" alt="WhatsApp Image 2026-10-14 at 20 20 24" src="https://github.com/user-attachments/assets/d73be185-0da6-4f28-9c18-43333edbb044" />
 
+**_15/10/26:_** Reunión via discord donde se trabajo en conjunto para la implementación final entre todas las activitys, realización de pruebas automatizadas y documentación faltante
+
+<img width="335" height="242" alt="reunión 15-10" src="https://github.com/user-attachments/assets/f6fa7cea-144a-4a2e-b428-d75245238133" />
