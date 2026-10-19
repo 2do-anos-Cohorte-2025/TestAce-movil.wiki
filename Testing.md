@@ -1,37 +1,57 @@
 # Testing, documentos y acceso a pruebas importantes 
-- ## [Plantilla de Test Cases](https://docs.google.com/spreadsheets/d/1H28F6mse43veETeqWimiep322Pli-zCs/edit?usp=sharing&ouid=109040756806699165924&rtpof=true&sd=true)
 
-- ## [Plan de Pruebas](https://docs.google.com/document/d/1UAT1iOgd_5LhJMBZs6BhO98DqV8Enbn2/edit?usp=sharing&ouid=109040756806699165924&rtpof=true&sd=true)
+Punto de entrada a la documentación de calidad y aseguramiento del software para el proyecto **Test Ace Movil**.
 
-- ## [Kanban - Sprint 2](https://github.com/orgs/2do-anos-Cohorte-2025/projects/9)
+## Documentación del Proyecto y Trazabilidad
 
-- ## Tests unitarios locales: JUnit + Mockito
-Esta sección describe los requisitos, comandos de ejecución y el detalle de los casos de prueba automatizados implementados en la aplicación Test Ace.
+*  **[Plantilla de Test Cases](https://docs.google.com/spreadsheets/d/1H28F6mse43veETeqWimiep322Pli-zCs/edit?usp=sharing&ouid=109040756806699165924&rtpof=true&sd=true)**
+*  **[Plan de Pruebas](https://docs.google.com/document/d/1UAT1iOgd_5LhJMBZs6BhO98DqV8Enbn2/edit?usp=sharing&ouid=109040756806699165924&rtpof=true&sd=true)**
+*  **[Tablero Kanban - Sprint 2](https://github.com/orgs/2do-anos-Cohorte-2025/projects/9)**
+*  **[Issues de Accesibilidad en GitHub](https://github.com/2do-anos-Cohorte-2025/TestAce-movil/issues?q=is%3Aissue+label%3Aaccesibilidad)**
 
+## Estrategia de Automatización (Pirámide de Testing)
+
+El proyecto sigue una estrategia basada en la Pirámide de Automatización para asegurar una suite eficiente, rápida y mantenible:
+<img width="500" height="500" alt="imagen" src="https://github.com/user-attachments/assets/de23843c-d786-4b80-9f0d-4c76428812f5" />
+### Justificación de la Estrategia:
+1. **Pruebas Unitarias:** Se priorizó la cobertura de la lógica de negocio en múltiples activities y modelos para garantizar la usabilidad de la aplicación.
+2. **Pruebas de Integración de Red:** Se aislaron las llamadas a la API consumidas por el repositorio utilizando `MockWebServer`, verificando la deserialización correcta del JSON y el manejo controlado de errores.
+3. **Pruebas de UI (Cúspide de la pirámide):** Se automatizó el flujo crítico de interacción de usuario aplicando el patrón **Screen Object Model (POM)**. 
+
+## Entornos y comandos de ejecución
 Para poder compilar y ejecutar correctamente las pruebas unitarias locales (JVM) del proyecto, asegúrate de cumplir con el siguiente entorno:
 * **JDK:** Versión 17 (requerida para la compilación del proyecto).
 * **Entorno de desarrollo:** Android Studio (versión compatible con Gradle 8+).
 * **Nivel de API:** Versión `Tiramisú` con SDK/API level `33` (Android 13).
-* **Dispositivo / Emulador:** No es estrictamente necesario tener un emulador abierto ni un dispositivo móvil.
+* **Dispositivo / Emulador:** Dispositivo físico o AVD configurado para pruebas instrumentadas de UI (`androidTest`).
 
 
 ### Cómo ejecutar los tests
 
-Puedes ejecutar la suite de pruebas unitarias locales utilizando la terminal integrada de Android Studio ubicada en la raíz del proyecto con los siguientes comandos:
+1. ### Tests Unitarios y de Integración de Red (JVM local):
 
-1. **En Windows (PowerShell):**
-   ```bash
-   .\gradlew testDebugUnitTest
+    - **En Windows (PowerShell):**
+       ```bash
+       .\gradlew testDebugUnitTest
 
-2. **En Windows (CMD):**
-   ```bash
-   gradlew testDebugUnitTest
+    - **En Windows (CMD):**
+       ```bash
+       gradlew testDebugUnitTest
 
-3. **En macOS / Linux:**
-   ```bash
-   ./gradlew testDebugUnitTest
+    - **En macOS / Linux:**
+       ```bash
+       ./gradlew testDebugUnitTest
 
-- ## [Pruebas de Caja Negra con POSTMAN](https://github.com/2do-anos-Cohorte-2025/simulador-examenes/tree/main/tests/api)
+2. ### Tests Instrumentados de UI y Accesibilidad (Necesita Emulador/Dispositivo):
+
+    - **En Windows / Linux / macOS:**
+       ```bash
+       ./gradlew connectedDebugAndroidTest
+       
+
+## Resultados y Reportes de Ejecución
+- Pruebas de Caja Negra (Postman):
+[Colección de Postman](https://github.com/2do-anos-Cohorte-2025/simulador-examenes/tree/main/tests/api)
 Evidencia de la colección creada. <br/>
 <img width="auto" height="500" alt="image" src="https://github.com/user-attachments/assets/feeb9b22-8b81-4506-89fc-821eae5afc0c" />
 
