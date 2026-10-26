@@ -36,3 +36,15 @@
     - Lara Gele
         - [TC-IE-07](https://docs.google.com/spreadsheets/d/1H28F6mse43veETeqWimiep322Pli-zCs/edit?gid=1710040107#gid=1710040107&range=A11)
         - [TC-IE-08](https://docs.google.com/spreadsheets/d/1H28F6mse43veETeqWimiep322Pli-zCs/edit?gid=1710040107#gid=1710040107&range=A12)
+    - Leandro Manuel Quiroga Perez
+        - [TC-ADM-01](https://docs.google.com/spreadsheets/d/1H28F6mse43veETeqWimiep322Pli-zCs/edit?gid=188286924#gid=188286924&range=A5)
+    - Luciano Nazareno Di Leo Rodriguez
+        - [TC-R-13](https://docs.google.com/spreadsheets/d/1H28F6mse43veETeqWimiep322Pli-zCs/edit?gid=349361852#gid=349361852&range=A17)
+        - [TC-R-09](https://docs.google.com/spreadsheets/d/1H28F6mse43veETeqWimiep322Pli-zCs/edit?gid=349361852#gid=349361852&range=A13)
+    - Cristian Felipe Pasquevich
+        - [TC-CE-06](https://docs.google.com/spreadsheets/d/1H28F6mse43veETeqWimiep322Pli-zCs/edit?gid=1363322050#gid=1363322050&range=A9)
+    - Lucía Abigail Chavez Sosa
+        - [TC-ME-09](https://docs.google.com/spreadsheets/d/1H28F6mse43veETeqWimiep322Pli-zCs/edit?gid=306753841#gid=306753841&range=A13)
+    - Cristian Felipe Pasquevich
+        - [TC-P-10](https://docs.google.com/spreadsheets/d/1H28F6mse43veETeqWimiep322Pli-zCs/edit?gid=1884381638#gid=1884381638&range=A14)
+    
