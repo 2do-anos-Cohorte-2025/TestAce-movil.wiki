@@ -45,6 +45,6 @@
         - [TC-CE-06](https://docs.google.com/spreadsheets/d/1H28F6mse43veETeqWimiep322Pli-zCs/edit?gid=1363322050#gid=1363322050&range=A9)
     - Lucía Abigail Chavez Sosa
         - [TC-ME-09](https://docs.google.com/spreadsheets/d/1H28F6mse43veETeqWimiep322Pli-zCs/edit?gid=306753841#gid=306753841&range=A13)
-    - Cristian Felipe Pasquevich
+    - Pablo Valentín Sosa Luque
         - [TC-P-10](https://docs.google.com/spreadsheets/d/1H28F6mse43veETeqWimiep322Pli-zCs/edit?gid=1884381638#gid=1884381638&range=A14)
     
