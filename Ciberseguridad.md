@@ -32,19 +32,56 @@
         - ...
 
 
-- ### Test Cases de Ciberseguridad
-    - Lara Gele
-        - [TC-IE-07](https://docs.google.com/spreadsheets/d/1H28F6mse43veETeqWimiep322Pli-zCs/edit?gid=1710040107#gid=1710040107&range=A11)
-        - [TC-IE-08](https://docs.google.com/spreadsheets/d/1H28F6mse43veETeqWimiep322Pli-zCs/edit?gid=1710040107#gid=1710040107&range=A12)
-    - Leandro Manuel Quiroga Perez
-        - [TC-ADM-01](https://docs.google.com/spreadsheets/d/1H28F6mse43veETeqWimiep322Pli-zCs/edit?gid=188286924#gid=188286924&range=A5)
-    - Luciano Nazareno Di Leo Rodriguez
-        - [TC-R-13](https://docs.google.com/spreadsheets/d/1H28F6mse43veETeqWimiep322Pli-zCs/edit?gid=349361852#gid=349361852&range=A17)
-        - [TC-R-09](https://docs.google.com/spreadsheets/d/1H28F6mse43veETeqWimiep322Pli-zCs/edit?gid=349361852#gid=349361852&range=A13)
-    - Cristian Felipe Pasquevich
-        - [TC-CE-06](https://docs.google.com/spreadsheets/d/1H28F6mse43veETeqWimiep322Pli-zCs/edit?gid=1363322050#gid=1363322050&range=A9)
-    - Lucía Abigail Chavez Sosa
-        - [TC-ME-09](https://docs.google.com/spreadsheets/d/1H28F6mse43veETeqWimiep322Pli-zCs/edit?gid=306753841#gid=306753841&range=A13)
-    - Pablo Valentín Sosa Luque
-        - [TC-P-10](https://docs.google.com/spreadsheets/d/1H28F6mse43veETeqWimiep322Pli-zCs/edit?gid=1884381638#gid=1884381638&range=A14)
-    
+## Interrelación Ciberseguridad y Testing
+
+
+### Políticas, monitoreo y responsables
+
+| Política | Monitoreo / Auditoría (frecuencia) | Responsables | TC asociados |
+|---|---|---|---|
+| **Control de acceso por rol.** Cada funcionalidad solo debe ser visible y usable por los roles autorizados (administrador, profesor, estudiante). | Se ejecutan antes de cada entrega y cada vez que se modifiquen roles o permisos. | Leandro Manuel Quiroga Perez y Cristian Felipe Pasquevich, con revisión final del Scrum Master. | TC-ADM-01, TC-CE-06 |
+| **Prevención de escalada de privilegios.** El backend debe ignorar campos como `rol`, `is_staff` o `is_superuser` enviados por el cliente y rechazar peticiones sin token válido. | Se ejecutan antes de cada release (merge a main). | Luciano Nazareno Di Leo Rodriguez y Pablo Valentín Sosa Luque, con revisión final del Scrum Master. | TC-R-13, TC-P-10 |
+| **Validación de entradas.** Los datos ingresados por el usuario deben tratarse como texto simple y no deben comprometer la base de datos (SQL injection, HTML). | Se ejecuta una vez por semana y antes de cada entrega. | Luciano Nazareno Di Leo Rodriguez, con revisión final del Scrum Master. | TC-R-09 |
+| **Integridad de los datos.** Los atributos calculados por el sistema (por ejemplo, el resultado de un intento) no pueden ser modificados por ningún usuario. | Se ejecuta antes de cada entrega. | Lara Gele, con revisión final del Scrum Master. | TC-IE-08 |
+| **Protección de los datos del usuario y confirmación de acciones destructivas.** El borrado de información debe pedir confirmación previa y eliminar solo los datos del usuario involucrado. | Se ejecutan antes de cada entrega. | Lara Gele y Lucía Abigail Chavez Sosa, con revisión final del Scrum Master. | TC-IE-07, TC-ME-09 |
+
+### Test Cases de Ciberseguridad
+
+- **Lara Gele**
+  - [TC-IE-07](https://docs.google.com/spreadsheets/d/1H28F6mse43veETeqWimiep322Pli-zCs/edit?gid=1710040107#gid=1710040107&range=A11)
+    - Política: protección de datos del usuario y confirmación de acciones destructivas.
+    - Qué verifica: al cancelar un intento de examen se muestra una advertencia, y al aceptar se borran de la base de datos el intento y las respuestas del usuario.
+    - Prioridad: Media. Frecuencia: antes de cada entrega. Responsable: Lara Gele.
+  - [TC-IE-08](https://docs.google.com/spreadsheets/d/1H28F6mse43veETeqWimiep322Pli-zCs/edit?gid=1710040107#gid=1710040107&range=A12)
+    - Política: integridad de los datos.
+    - Qué verifica: el atributo `resultado` de un intento no puede agregarse ni modificarse manualmente desde un endpoint (PATCH en Postman), sin importar el rol.
+    - Prioridad: Alta. Frecuencia: antes de cada entrega. Responsable: Lara Gele.
+- **Leandro Manuel Quiroga Perez**
+  - [TC-ADM-01](https://docs.google.com/spreadsheets/d/1H28F6mse43veETeqWimiep322Pli-zCs/edit?gid=188286924#gid=188286924&range=A5)
+    - Política: control de acceso por rol.
+    - Qué verifica: un usuario con rol estudiante o profesor no ve el ítem "Panel de administración" en el menú del home.
+    - Prioridad: Crítica. Frecuencia: antes de cada entrega y ante cambios de roles. Responsable: Leandro Manuel Quiroga Perez.
+- **Luciano Nazareno Di Leo Rodriguez**
+  - [TC-R-09](https://docs.google.com/spreadsheets/d/1H28F6mse43veETeqWimiep322Pli-zCs/edit?gid=349361852#gid=349361852&range=A13)
+    - Política: validación de entradas.
+    - Qué verifica: el registro con caracteres especiales (`Robert'); DROP TABLE Usuario;--`, `<b>Test</b>`) no rompe la app y se guarda como texto simple. La base sigue funcionando.
+    - Prioridad: Media. Frecuencia: semanal y antes de cada entrega. Responsable: Luciano Nazareno Di Leo Rodriguez.
+  - [TC-R-13](https://docs.google.com/spreadsheets/d/1H28F6mse43veETeqWimiep322Pli-zCs/edit?gid=349361852#gid=349361852&range=A17)
+    - Política: prevención de escalada de privilegios.
+    - Qué verifica: el registro no permite autoasignarse el rol de administrador enviando `rol`, `is_staff` e `is_superuser` en el pedido. El usuario queda como "estudiante" y sin permisos de staff.
+    - Prioridad: Crítica. Frecuencia: antes de cada release (merge a main). Responsable: Luciano Nazareno Di Leo Rodriguez.
+- **Cristian Felipe Pasquevich**
+  - [TC-CE-06](https://docs.google.com/spreadsheets/d/1H28F6mse43veETeqWimiep322Pli-zCs/edit?gid=1363322050#gid=1363322050&range=A9)
+    - Política: control de acceso por rol.
+    - Qué verifica: un usuario con rol profesor puede crear un examen y este queda asociado a su usuario.
+    - Prioridad: Alta. Frecuencia: antes de cada entrega. Responsable: Cristian Felipe Pasquevich.
+- **Lucía Abigail Chavez Sosa**
+  - [TC-ME-09](https://docs.google.com/spreadsheets/d/1H28F6mse43veETeqWimiep322Pli-zCs/edit?gid=306753841#gid=306753841&range=A13)
+    - Política: confirmación de acciones destructivas.
+    - Qué verifica: al elegir "Eliminar" en un examen aparece el cartel "¿Está seguro de que quiere eliminar este examen?" antes de borrar.
+    - Prioridad: Alta. Frecuencia: antes de cada entrega. Responsable: Lucía Abigail Chavez Sosa.
+- **Pablo Valentín Sosa Luque**
+  - [TC-P-10](https://docs.google.com/spreadsheets/d/1H28F6mse43veETeqWimiep322Pli-zCs/edit?gid=1884381638#gid=1884381638&range=A14)
+    - Política: prevención de escalada de privilegios y control de acceso.
+    - Qué verifica: el endpoint `auth/perfil/` solo permite modificar nombre y apellido (ignora `rol`) y responde 401 a las peticiones sin token.
+    - Prioridad: Crítica. Frecuencia: antes de cada release (merge a main). Responsable: Pablo Valentín Sosa Luque.
