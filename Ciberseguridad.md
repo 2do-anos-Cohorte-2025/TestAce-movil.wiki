@@ -85,3 +85,15 @@
     - Política: prevención de escalada de privilegios y control de acceso.
     - Qué verifica: el endpoint `auth/perfil/` solo permite modificar nombre y apellido (ignora `rol`) y responde 401 a las peticiones sin token.
     - Prioridad: Crítica. Frecuencia: antes de cada release (merge a main). Responsable: Pablo Valentín Sosa Luque.
+
+## Registros de seguridad
+
+### Eventos registrados
+
+Evento | Nivel | Datos registrados
+-- | -- | --
+Inicio de sesión exitoso | INFO | fecha y hora, usuario_id, rol, IP de origen
+Inicio de sesión fallido: campos vacíos | WARNING | fecha y hora, IP
+Inicio de sesión fallido: email inexistente | WARNING | fecha y hora, email ingresado, IP
+Inicio de sesión fallido: contraseña incorrecta | WARNING | fecha y hora, usuario_id, IP
+Inicio de sesión fallido: cuenta desactivada | WARNING | fecha y hora, usuario_id, IP
